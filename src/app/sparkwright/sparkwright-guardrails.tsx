@@ -36,16 +36,17 @@ export default function SparkwrightGuardrails() {
               className="mt-2 h-1.5 w-1.5 flex-none rounded-[2px] bg-gradient-to-br from-teal-light to-teal"
             />
             <p className="text-sm text-muted leading-relaxed">
-              {/* "by design", not "enforced": since kit v3.238.0 the kit's own
-                  repo runs agent sessions under the owner's admin login until
-                  its identity switch lands (SWAS-172, SWAS-173). Restoring
-                  "enforced" then is expected — check MATURITY.md first. */}
+              {/* "by design", not "enforced": that is MATURITY.md's own wording
+                  as of kit v3.252.1. The kit's agent sessions now act under
+                  their own account, but two-person review is declared absent.
+                  Restore "enforced" only once MATURITY.md says it. */}
               <strong>Separation of duties, by design</strong> &mdash; the
               merge is bound to the commit that was actually reviewed
               (<Kbd>shipped == approved</Kbd>), and branch protection carries
               it to the merge button: the last hand on the code is never the
-              hand that approves it. And the kit checks that an agent&rsquo;s
-              login can push but never administer.
+              hand that approves it. Your agent works under its own limited
+              account, never yours, and the kit checks that its login can push
+              but never administer.
             </p>
           </li>
                     <li className="flex gap-3">
@@ -71,7 +72,9 @@ export default function SparkwrightGuardrails() {
             <p className="text-sm text-muted leading-relaxed">
               <strong>Ratification</strong> &mdash; an agent never silently
               changes the standards, process, or control-plane files that
-              govern it.
+              govern it. Opt in to the trust pin, and the guard that runs is
+              the copy your protected main branch accepted, not one a branch
+              has edited.
             </p>
           </li>
                   </ul>
