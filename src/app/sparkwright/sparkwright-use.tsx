@@ -21,10 +21,10 @@ export default function SparkwrightUse() {
                 One command from the kit to your project
               </h3>
               <p className="text-sm text-muted leading-relaxed">
-                Five questions &mdash; stack, solo or team, board, which agent
-                tools, and a name &mdash; then it exports a clean project,
-                checks your toolchain, runs Inception&rsquo;s setup and checks
-                again, ending with a list of what&rsquo;s still owed. Your
+                Five questions &mdash; stack, who approves and which account
+                your agent works under, board, which agent tools, and a name
+                &mdash; then it exports a clean project, checks your
+                toolchain, runs Inception&rsquo;s setup and checks again, ending with a list of what&rsquo;s still owed. Your
                 tree gets only what your project uses &mdash; the kit&rsquo;s
                 own development machinery stays behind &mdash; and each later
                 release arrives as a patch you review and apply, never a
@@ -60,8 +60,9 @@ export default function SparkwrightUse() {
               </h3>
               <p className="text-sm text-muted leading-relaxed">
                 Every backlog item runs the loop, and your team holds the
-                gates. Start solo; when people join, one command makes it a
-                team &mdash; no second Inception.
+                gates. Start with one person and one agent account; when
+                people join, one command adds them &mdash; no second
+                Inception.
               </p>
             </div>
           </li>
@@ -120,6 +121,24 @@ export default function SparkwrightUse() {
               <em>time-boxed waiver</em>: tracked, owned,
               ratified, and capped at 90 days. Never a silently disabled check.
               Secret-scan and branch protection can never be waived at all.
+            </p>
+          </Callout>
+        </div>
+
+        <div className="mt-6 max-w-[720px]">
+          <Callout>
+            <p>
+              {/* "early use" and the per-clone verification are the kit's own
+                  terms (v3.252.1, docs/adoption/contributor-mode-workflow.md):
+                  no live use in a team repo until its section 6 check passes.
+                  Drop "early use" only once that page's status line goes. */}
+              <strong>Your team hasn&rsquo;t adopted it? Use it
+              yourself.</strong> Contributor mode, new and in early use, keeps
+              the kit in its own checkout and commits none of its files to your
+              team&rsquo;s repo. Your agent pushes only branches it created,
+              opens draft pull requests with the evidence attached, and never
+              merges. Your team&rsquo;s review and CI stay exactly as they are.
+              You verify it on each clone before the first live ticket.
             </p>
           </Callout>
         </div>

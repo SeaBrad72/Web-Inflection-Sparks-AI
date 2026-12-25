@@ -49,7 +49,7 @@ export default function SparkwrightEnterprise() {
           <Card title="A staged rollout">
             <p className="text-sm text-muted leading-relaxed">
               A Stage 1–4 maturity model tightens conformance as you scale.
-              Solo and lite tracks are first-class; non-negotiables
+              One-person and lite tracks are first-class; non-negotiables
               (secret-scan, branch-protection) always hold.
             </p>
           </Card>
