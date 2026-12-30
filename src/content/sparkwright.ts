@@ -47,12 +47,12 @@ export const sparkwrightSchema = z.object({
 export type Sparkwright = z.infer<typeof sparkwrightSchema>;
 
 export const SPARKWRIGHT = {
-  version: "v3.252.1",
+  version: "v3.252.2",
   maturity: "release-candidate",
   license: "Apache-2.0",
   repoUrl: "https://github.com/SeaBrad72/sparkwright",
-  lastReleaseAt: "2026-12-25",
-  lastReviewed: "2026-12-25",
+  lastReleaseAt: "2026-12-29",
+  lastReviewed: "2026-12-29",
   harnesses: [
     {
       name: "Claude Code",
